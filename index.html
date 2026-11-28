@@ -4,6 +4,71 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Puzzles</title>
+  <style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  .item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .item-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fff;
+  }
+
+  .item-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+
+  .item-content {
+    flex: 1;
+  }
+
+  .item-title {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    color: #111;
+  }
+
+  .item-bullets {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .item-bullets li {
+    margin-bottom: 6px;
+  }
+
+  /* Responsive adjustment for small mobile screens */
+  @media (max-width: 500px) {
+    .item-card {
+      flex-direction: column;
+    }
+    .item-image {
+      width: 100%;
+      height: 200px;
+    }
+  }
+</style>
 </head>
 <body>
   <h1>My Puzzles</h1>
