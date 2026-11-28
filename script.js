@@ -1,22 +1,22 @@
-async function loadBooks() {
-  const list = document.querySelector("#book-list");
+async function loadPuzzles() {
+  const list = document.querySelector("#puzzle-list");
   const error = document.querySelector("#error");
 
   try {
     const response = await fetch("./puzzles.json");
-    if (!response.ok) throw new Error(`Could not load books (${response.status})`);
+    if (!response.ok) throw new Error(`Could not load puzzles (${response.status})`);
 
-    const books = await response.json();
+    const puzzles = await response.json();
 
-    for (const book of books) {
+    for (const puzzle of puzzles) {
       const item = document.createElement("li");
-      item.textContent = `${book.title} — ${book.author} (${book.year})`;
+      item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${book.Publisher})`;
       list.append(item);
     }
   } catch (err) {
-    error.textContent = "Could not load the book list.";
+    error.textContent = "Could not load the puzzle list.";
     console.error(err);
   }
 }
 
-loadBooks();
+loadPuzzles();
