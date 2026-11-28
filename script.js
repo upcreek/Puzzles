@@ -10,7 +10,7 @@ async function loadPuzzles() {
 
     for (const puzzle of puzzles) {
       const item = document.createElement("li");
-      item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${book.Publisher})`;
+      item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${puzzle.Publisher})`;
       list.append(item);
     }
   } catch (err) {
