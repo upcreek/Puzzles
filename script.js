@@ -13,7 +13,7 @@ async function loadPuzzles() {
       li.classList.add('item-card');
       const img = document.createElement('img');
       img.src = `./${puzzle.Image}`;
-      img.alt = ${puzzle.Title};
+      img.alt = `${puzzle.Title}`;
       img.classList.add('item-image');
       
       const contentDiv = document.createElement('div');
@@ -21,18 +21,18 @@ async function loadPuzzles() {
       
       const h3 = document.createElement('h3');
       h3.classList.add('item-title');
-      h3.textContent = {puzzle.Title};
+      h3.textContent = `${puzzle.Title}`;
       
       const ul = document.createElement('ul');
       ul.classList.add('item-bullets');
       
       const bulletTexts = [
-        ${puzzle.ISBN},
-        ${puzzle.Publisher},
-        ${puzzle.Description},
-        ${puzzle.Dimensions},
-        ${puzzle.Artist},
-        ${puzzle.Pieces}
+        `${puzzle.ISBN}`,
+        `${puzzle.Publisher}`,
+        `${puzzle.Description}`,
+        `${puzzle.Dimensions}`,
+        `${puzzle.Artist}`,
+        `${puzzle.Pieces}`
       ];
       
       bulletTexts.forEach(text => {
