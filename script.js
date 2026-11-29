@@ -9,12 +9,38 @@ async function loadPuzzles() {
     const puzzles = await response.json();
 
     for (const puzzle of puzzles) {
-      const item = document.createElement("li");
-      item.classList.add('item-card');
+      const li = document.createElement('li');
+      li.classList.add('item-card');
       const img = document.createElement('img');
       img.src = ${puzzle.Image};
+      img.alt = 'Item 1';
       img.classList.add('item-image');
-      item.append(img);
+      
+      const contentDiv = document.createElement('div');
+      contentDiv.classList.add('item-content');
+      
+      const h3 = document.createElement('h3');
+      h3.classList.add('item-title');
+      h3.textContent = 'First Item Title';
+      
+      const ul = document.createElement('ul');
+      ul.classList.add('item-bullets');
+      
+      const bulletTexts = [
+        'Key feature or detail number one',
+        'Second important specification or highlight',
+        'Third piece of relevant information'
+      ];
+      
+      bulletTexts.forEach(text => {
+        const bulletLi = document.createElement('li');
+        bulletLi.textContent = text;
+        ul.appendChild(bulletLi);
+      });
+      
+      contentDiv.append(h3, ul);
+      li.append(img, contentDiv);
+
       
       #item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${puzzle.Publisher})`;
       list.append(item);
