@@ -318,5 +318,45 @@
     "Artist": "Boyoun Kim",
     "Pieces": "500",
     "Image": "curious-cats.webp"
+  },
+  {
+    "Title": "Cozy Bookshop",
+    "ISBN": "",
+    "Publisher": "",
+    "Description": "",
+    "Dimensions": "",
+    "Artist": "",
+    "Pieces": "500",
+    "Image": "cozybookshop.jpg"
+  },
+  {
+    "Title": "Pitter Patter",
+    "ISBN": "",
+    "Publisher": "",
+    "Description": "",
+    "Dimensions": "",
+    "Artist": "",
+    "Pieces": "500",
+    "Image": "pitterpatter.jpg"
+  },
+  {
+    "Title": "Christmas Lights",
+    "ISBN": "",
+    "Publisher": "",
+    "Description": "",
+    "Dimensions": "",
+    "Artist": "",
+    "Pieces": "500",
+    "Image": "christmaslights.jpg"
+  },
+  {
+    "Title": "Merry Furballs",
+    "ISBN": "",
+    "Publisher": "",
+    "Description": "",
+    "Dimensions": "",
+    "Artist": "",
+    "Pieces": "500",
+    "Image": "merryfurballs.jpg"
   }
 ]
