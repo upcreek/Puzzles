@@ -45,7 +45,7 @@ async function loadPuzzles() {
       });
       
       contentDiv.append(h3, ul);
-      li.append(img, contentDiv);
+      li.append(link, contentDiv);
 
       list.append(li);
     }
