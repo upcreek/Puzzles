@@ -15,7 +15,8 @@ async function loadPuzzles() {
       img.src = ${puzzle.Image};
       img.classList.add('item-image');
       item.append(img);
-      item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${puzzle.Publisher})`;
+      
+      #item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${puzzle.Publisher})`;
       list.append(item);
     }
   } catch (err) {
