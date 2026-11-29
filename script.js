@@ -30,12 +30,12 @@ async function loadPuzzles() {
       ul.classList.add('item-bullets');
       
       const bulletTexts = [
-        `${puzzle.ISBN}`,
-        `${puzzle.Publisher}`,
-        `${puzzle.Description}`,
-        `${puzzle.Dimensions}`,
-        `${puzzle.Artist}`,
-        `${puzzle.Pieces}`
+        `ISBN - ${puzzle.ISBN}`,
+        `Publisher - ${puzzle.Publisher}`,
+        `Description - ${puzzle.Description}`,
+        `Dimensions - ${puzzle.Dimensions}`,
+        `Artist - ${puzzle.Artist}`,
+        `Pieces - ${puzzle.Pieces}`
       ];
       
       bulletTexts.forEach(text => {
