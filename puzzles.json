@@ -292,20 +292,20 @@
   {
     "Title": "Cozy Bookshop",
     "ISBN": "",
-    "Publisher": "",
+    "Publisher": "Hobbry",
     "Description": "",
-    "Dimensions": "",
-    "Artist": "",
+    "Dimensions": "14” x 20”",
+    "Artist": "Nicolle Lalonde",
     "Pieces": "500",
     "Image": "cozybookshop.jpg"
   },
   {
     "Title": "Pitter Patter",
     "ISBN": "",
-    "Publisher": "",
+    "Publisher": "Hobbry",
     "Description": "",
-    "Dimensions": "",
-    "Artist": "",
+    "Dimensions": "14” x 20”",
+    "Artist": "Nicolle Lalonde",
     "Pieces": "500",
     "Image": "pitterpatter.jpg"
   },
@@ -320,24 +320,24 @@
     "Image": "393386069.jpeg"
   },
   {
-    "Title": "Christmas Lights",
-    "ISBN": "",
-    "Publisher": "",
-    "Description": "",
-    "Dimensions": "",
-    "Artist": "",
+    "Title": "Winter Lights",
+    "ISBN": "9780735362147",
+    "Publisher": "Galison",
+    "Description": "Put together the Winter Lights Foil 500 piece puzzle from Galison to reveal a fun night time image of a vibrant city all lit up and decorated for the holiday season.",
+    "Dimensions": "20” x 20”",
+    "Artist": "Joy Laforme",
     "Pieces": "500",
-    "Image": "christmaslights.jpg"
+    "Image": "winterlights.jpg"
   },
   {
-    "Title": "Merry Furballs",
-    "ISBN": "",
-    "Publisher": "",
-    "Description": "",
-    "Dimensions": "",
-    "Artist": "",
+    "Title": "Festive Furballs",
+    "ISBN": "9780735362192",
+    "Publisher": "Galison",
+    "Description": "There are thirty fun and unique cats featured on the Festive Fur Balls 500 Piece Puzzle from Galison. Piece together this puzzle to reveal the portrait of each loveable face over a cup of hot chocolate or egg nog!",
+    "Dimensions": "20” x 20”",
+    "Artist": "Liza Lewis",
     "Pieces": "500",
-    "Image": "merryfurballs.jpg"
+    "Image": "festivefurballs.jpg"
   },
   {
     "Title": "Homemade Holidays",
