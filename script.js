@@ -13,7 +13,7 @@ async function loadPuzzles() {
       li.classList.add('item-card');
       const img = document.createElement('img');
       img.src = './' + ${puzzle.Image};
-      img.alt = 'Item 1';
+      img.alt = ${puzzle.Title};
       img.classList.add('item-image');
       
       const contentDiv = document.createElement('div');
@@ -21,7 +21,7 @@ async function loadPuzzles() {
       
       const h3 = document.createElement('h3');
       h3.classList.add('item-title');
-      h3.textContent = 'First Item Title';
+      h3.textContent = {puzzle.Title};
       
       const ul = document.createElement('ul');
       ul.classList.add('item-bullets');
@@ -41,9 +41,7 @@ async function loadPuzzles() {
       contentDiv.append(h3, ul);
       li.append(img, contentDiv);
 
-      
-      #item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${puzzle.Publisher})`;
-      list.append(item);
+      list.append(li);
     }
   } catch (err) {
     error.textContent = "Could not load the puzzle list.";
