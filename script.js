@@ -10,6 +10,9 @@ async function loadPuzzles() {
 
     for (const puzzle of puzzles) {
       const item = document.createElement("li");
+      item.classList.add('item-card');
+      const img = document.createElement('img');
+      item.append(img);
       item.textContent = `${puzzle.Title} — ${puzzle.ISBN} (${puzzle.Publisher})`;
       list.append(item);
     }
