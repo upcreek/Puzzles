@@ -12,7 +12,7 @@ async function loadPuzzles() {
       const li = document.createElement('li');
       li.classList.add('item-card');
       const img = document.createElement('img');
-      img.src = './' + ${puzzle.Image};
+      img.src = './' + (${puzzle.Image});
       img.alt = ${puzzle.Title};
       img.classList.add('item-image');
       
