@@ -11,10 +11,13 @@ async function loadPuzzles() {
     for (const puzzle of puzzles) {
       const li = document.createElement('li');
       li.classList.add('item-card');
+      const link = document.createElement('a');
+      link.href = `./${puzzle.Image}`;
       const img = document.createElement('img');
       img.src = `./${puzzle.Image}`;
       img.alt = `${puzzle.Title}`;
       img.classList.add('item-image');
+      link.appendChild(img);
       
       const contentDiv = document.createElement('div');
       contentDiv.classList.add('item-content');
